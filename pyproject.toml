@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "auto-mas-storage-cleaner"
+version = "0.1.0"
+description = "AUTO-MAS 空间分析与清理工具插件：可视化查看 history 与 data 目录占比，按风险分级与影响说明安全清理至系统回收站"
+readme = { file = "README.md", content-type = "text/markdown" }
+requires-python = ">=3.12,<3.13"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
+authors = [{ name = "悠闲小子" }]
+keywords = ["auto-mas-plugin", "auto-mas-id:storage_cleaner"]
+dependencies = [
+    "auto-mas-core>=5.10.0b4,<5.11",
+    "send2trash>=1.8.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Douya36/auto-mas-storage-cleaner"
+Repository = "https://github.com/Douya36/auto-mas-storage-cleaner"
+Issues = "https://github.com/Douya36/auto-mas-storage-cleaner/issues"
+Changelog = "https://github.com/Douya36/auto-mas-storage-cleaner/blob/main/CHANGELOG.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["storage_cleaner", "storage_cleaner.*"]
+
+[tool.setuptools.package-data]
+storage_cleaner = ["i18n/*.json", "ui/*", "ui/**/*"]

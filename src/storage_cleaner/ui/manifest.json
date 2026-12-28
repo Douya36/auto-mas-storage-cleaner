@@ -1,0 +1,18 @@
+{
+  "manifestVersion": 1,
+  "pages": {
+    "workbench": {
+      "web": {
+        "entry": "panel.js",
+        "panelApi": 2,
+        "styles": ["panel.css"]
+      }
+    }
+  },
+  "bindings": [
+    {
+      "surface": "tools",
+      "page": "workbench"
+    }
+  ]
+}

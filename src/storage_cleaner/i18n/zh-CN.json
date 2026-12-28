@@ -1,0 +1,4 @@
+{
+  "plugins.storage_cleaner.panel.title": "空间分析与清理",
+  "plugins.storage_cleaner.panel.recycleNotice": "清理将移入系统回收站，可随时还原；如需立即释放磁盘空间请清空回收站"
+}
